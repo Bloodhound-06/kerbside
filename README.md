@@ -18,20 +18,20 @@
 
 ## What it does
 
-**Records every session**  
-Everything you drive or watch is logged in the background. Races are kept; practice and qualifying clean themselves up after a few days.
+### Records every session
+Kerbside saves every session you drive or spectate while SimHub is running. Races stay until you delete them. Practice and qualifying are deleted after a few days, unless you choose to keep them.
 
-**Live stream overlay**  
-A broadcast-style overlay for OBS – timing tower, relative, fuel and stint, inputs. Add it as a browser source.
+### Live stream overlay
+An overlay for OBS with a timing tower, the relative, fuel and inputs. You add it in OBS as a browser source.
 
-**Moments**  
-Overtakes, battles, incidents, pit stops and your own marks, found automatically. Click one and the iRacing replay jumps there.
+### Moments
+After a session, Kerbside lists the overtakes, battles, incidents and pit stops, plus any moments you marked yourself. Click one to jump to it in the iRacing replay.
 
-**Producer**  
-Build an edit while the replay plays: cuts, cameras, slow motion, overlay style. Kerbside drives iRacing and OBS and records it as one video, overlay burned in.
+### Producer
+Make a race video from the replay. You pick the cuts, cameras, slow-motion parts and overlay style, and Kerbside controls iRacing and OBS to record it as one video with the overlay on it.
 
-**Race Director**  
-Race control calls in a real voice – start, cautions, flags, new leaders, final laps, winners – with RACE CONTROL captions on the overlay.
+### Race Director
+A race control voice that calls the start, cautions, flags, new leaders, the final lap and the winners. The calls also show up as captions on the overlay.
 
 ## Install
 1. Install [SimHub](https://www.simhubdash.com/) if you don't have it.
