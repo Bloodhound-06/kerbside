@@ -5,9 +5,6 @@
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/Bloodhound-06/kerbside?include_prereleases&label=version&color=e5322d&style=flat-square" alt="Latest version"></a>
   <a href="../../releases"><img src="https://img.shields.io/github/downloads/Bloodhound-06/kerbside/total?label=downloads&color=2a2d35&style=flat-square" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/game-iRacing-2a2d35?style=flat-square" alt="Game: iRacing">
-  <img src="https://img.shields.io/badge/needs-SimHub-2a2d35?style=flat-square" alt="Needs SimHub">
-  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-2a2d35?style=flat-square" alt="Windows 10/11">
 </p>
 
 <p align="center">
